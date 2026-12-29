@@ -1,0 +1,17 @@
+{
+ "name": "Laboratuvar tercih haritası",
+ "short_name": "Tercih Haritası",
+ "lang": "tr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#0c1c33",
+ "icons": [
+  {
+   "src": "ikon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
